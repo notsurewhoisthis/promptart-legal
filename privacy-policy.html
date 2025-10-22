@@ -71,6 +71,13 @@
             <li><strong>Photos:</strong> Images you select from your photo library or capture using the camera for transformation</li>
             <li><strong>Custom Prompts:</strong> Text descriptions you provide for custom transformations</li>
         </ul>
+
+        <h3>Face Data (Biometric Information)</h3>
+        <p><strong>We do not collect biometric identifiers or facial recognition data.</strong> In particular, the app does not collect or derive facial geometry, depth data, face maps, face landmarks, or any other information that can be used to uniquely identify or verify a person’s identity.</p>
+        <ul>
+            <li><strong>No Apple face frameworks:</strong> We do not use Apple’s TrueDepth Camera, ARKit face tracking, Vision face detection/recognition APIs, or Face ID.</li>
+            <li><strong>Photos that may include faces:</strong> The only face-related content we handle is the user-selected image itself (which may contain faces). We treat these as ordinary photos for temporary processing only.</li>
+        </ul>
         
         <h3>Information Collected Automatically</h3>
         <ul>
@@ -130,6 +137,14 @@
             <li>Original and transformed images are deleted from our servers immediately after processing</li>
             <li>We do not store your photos permanently on our servers</li>
         </ul>
+
+        <h3>Face Data Use, Sharing, and Retention</h3>
+        <ul>
+            <li><strong>Use:</strong> User-provided photos (which may include faces) are used solely to generate the requested artistic transformation. We do not use photos to identify, verify, or profile users, and we do not infer sensitive attributes (e.g., age, gender, ethnicity).</li>
+            <li><strong>Sharing:</strong> Photos are shared only with our processing provider (Google’s Gemini API) to complete your request. We do not sell photos or face-related information.</li>
+            <li><strong>Storage:</strong> We do not persist original or full transformed images on our servers. Transformed results are saved to your device. For abuse prevention and diagnostics, we may store minimal, non‑reconstructable metadata (e.g., a truncated prefix of a transformed image and timestamps) in Firebase (United States). This metadata cannot be used to reconstruct a person’s face.</li>
+            <li><strong>Retention:</strong> Photos are deleted from our servers immediately after processing. Any minimal metadata is retained only as long as needed for security/operations and is removed upon account deletion.</li>
+        </ul>
         
         <h3>Data Storage Locations</h3>
         <ul>
@@ -172,6 +187,14 @@
             <tr>
                 <td>Photos</td>
                 <td>Deleted immediately after processing</td>
+            </tr>
+            <tr>
+                <td>Face geometry / TrueDepth data</td>
+                <td>Not collected</td>
+            </tr>
+            <tr>
+                <td>Minimal transformation metadata (non‑reconstructable)</td>
+                <td>Only for security/operations; removed on account deletion</td>
             </tr>
             <tr>
                 <td>Account data</td>
